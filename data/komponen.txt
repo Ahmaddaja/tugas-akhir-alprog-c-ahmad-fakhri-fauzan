@@ -1,0 +1,24 @@
+# ============================================================
+# ELECTRONIC COMPONENT INVENTORY SYSTEM - Data File
+# Format: ID|NAMA|KATEGORI|LOKASI|SATUAN|STOK|STOK_MIN|HARGA|DESKRIPSI
+# ============================================================
+1|Resistor 10K Ohm|Resistor|Rak-A1|pcs|150|20|500.00|Resistor karbon film 10K 1/4W toleransi 5%
+2|Resistor 1K Ohm|Resistor|Rak-A1|pcs|200|20|500.00|Resistor karbon film 1K 1/4W toleransi 5%
+3|Kapasitor 100uF|Kapasitor|Rak-A2|pcs|80|10|1500.00|Kapasitor elektrolit 100uF 25V
+4|Kapasitor 10uF|Kapasitor|Rak-A2|pcs|90|10|1200.00|Kapasitor elektrolit 10uF 16V
+5|LED Merah 5mm|LED|Rak-B1|pcs|300|30|300.00|LED merah difus 5mm 2V 20mA
+6|LED Hijau 5mm|LED|Rak-B1|pcs|250|30|300.00|LED hijau difus 5mm 2.1V 20mA
+7|Transistor NPN BC547|Transistor|Rak-B2|pcs|120|15|800.00|Transistor NPN BC547 TO-92
+8|Transistor PNP BC557|Transistor|Rak-B2|pcs|100|15|800.00|Transistor PNP BC557 TO-92
+9|IC 555 Timer|IC|Rak-C1|pcs|60|8|3500.00|IC timer serbaguna NE555
+10|IC Op-Amp LM741|IC|Rak-C1|pcs|45|8|4000.00|IC op-amp LM741 DIP-8
+11|Arduino Uno R3|Mikrokontroler|Rak-D1|unit|15|3|85000.00|Board Arduino Uno R3 ATmega328P
+12|Arduino Nano|Mikrokontroler|Rak-D1|unit|12|3|75000.00|Board Arduino Nano ATmega328P
+13|Sensor Suhu DHT11|Sensor|Rak-D2|pcs|25|5|18000.00|Sensor suhu dan kelembaban DHT11
+14|Sensor Ultrasonic HC-SR04|Sensor|Rak-D2|pcs|20|5|22000.00|Sensor jarak ultrasonik HC-SR04
+15|Relay 5V|Relay|Rak-E1|pcs|3|5|12000.00|Relay 5V 10A single channel
+16|Push Button|Switch|Rak-E2|pcs|200|25|500.00|Push button tactile 6x6mm
+17|LCD 16x2|Display|Rak-F1|unit|8|3|35000.00|LCD karakter 16x2 HD44780 tanpa backlight
+18|Buzzer 5V|Aktuator|Rak-F2|pcs|40|8|3500.00|Buzzer piezo aktif 5V
+19|Dioda 1N4007|Dioda|Rak-A3|pcs|180|20|400.00|Dioda rectifier 1N4007 1A 1000V
+20|Kristal 16MHz|Kristal|Rak-C2|pcs|30|5|5000.00|Kristal osilator 16MHz untuk mikrokontroler

@@ -1,0 +1,33 @@
+============================================================
+       LAPORAN INVENTARIS KOMPONEN ELEKTRONIK
+============================================================
+
+Jumlah Jenis Komponen : 20 jenis
+Jumlah Kategori       : 13 kategori
+Total Stok Semua      : 1928 unit
+Nilai Total Inventori : Rp 4977000
+
+------------------------------------------------------------
+ID   NAMA                   KATEGORI        STOK   ST.MIN   HARGA (Rp)
+------------------------------------------------------------
+1    Resistor 10K Ohm       Resistor        150    20              500
+2    Resistor 1K Ohm        Resistor        200    20              500
+3    Kapasitor 100uF        Kapasitor       80     10             1500
+4    Kapasitor 10uF         Kapasitor       90     10             1200
+5    LED Merah 5mm          LED             300    30              300
+6    LED Hijau 5mm          LED             250    30              300
+7    Transistor NPN BC547   Transistor      120    15              800
+8    Transistor PNP BC557   Transistor      100    15              800
+9    IC 555 Timer           IC              60     8              3500
+10   IC Op-Amp LM741        IC              45     8              4000
+11   Arduino Uno R3         Mikrokontroler  15     3             85000
+12   Arduino Nano           Mikrokontroler  12     3             75000
+13   Sensor Suhu DHT11      Sensor          25     5             18000
+14   Sensor Ultrasonic HC-SR04 Sensor          20     5             22000
+15   Relay 5V               Relay           3      5             12000
+16   Push Button            Switch          200    25              500
+17   LCD 16x2               Display         8      3             35000
+18   Buzzer 5V              Aktuator        40     8              3500
+19   Dioda 1N4007           Dioda           180    20              400
+20   Kristal 16MHz          Kristal         30     5              5000
+============================================================
