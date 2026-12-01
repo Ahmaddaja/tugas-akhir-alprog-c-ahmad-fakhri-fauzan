@@ -1,0 +1,1 @@
+Dalam kegiatan praktikum elektronika, terdapat berbagai macam komponen seperti resistor, kapasitor, LED, transistor, sensor, dan mikrokontroler. Banyaknya jenis komponen dapat menyebabkan kesulitan dalam mengetahui jumlah stok, lokasi penyimpanan, serta informasi setiap komponen.
